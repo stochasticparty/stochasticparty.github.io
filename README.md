@@ -1,1 +1,1 @@
-# stochasticparty.github.io
+# stochastic.party
